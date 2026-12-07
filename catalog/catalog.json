@@ -361,9 +361,9 @@
       "plugin_file": "multisite-toolbar-additions/multisite-toolbar-additions.php",
       "category": "Multisite",
       "dependencies": [],
-      "version": "4.2.2",
-      "download_url": "https://github.com/deckerweb/multisite-toolbar-additions/releases/download/v4.2.2/multisite-toolbar-additions-4.2.2.zip",
-      "sha256": "6e9164f605c7c9132bd4239b1017ed2295afab752a8991d853eafa4fe8333d88",
+      "version": "4.3.0",
+      "download_url": "https://github.com/deckerweb/multisite-toolbar-additions/releases/download/v4.3.0/multisite-toolbar-additions-4.3.0.zip",
+      "sha256": "372acec012b4e244b1c9bac28c4aa8787f311be6c573c5eb95b54554988512aa",
       "requires_wp": "6.7",
       "requires_php": "8.2",
       "github_stars": 12,
@@ -375,7 +375,7 @@
       "icon": "assets/icons/multisite-toolbar-additions-34b76a02a055.png",
       "icon_label": "MTA",
       "icon_background": "#edf2f5",
-      "published_at": "2026-11-08T23:01:59Z",
+      "published_at": "2026-12-07T08:34:43Z",
       "series_memberships": [
         "quicknav"
       ],
@@ -838,11 +838,11 @@
       "name": "Site Essentials",
       "description": "Configure WordPress core behavior with focused controls, reusable presets and site-specific settings.",
       "description_de": "WordPress-Grundfunktionen mit gezielten Optionen, wiederverwendbaren Vorlagen und websitebezogenen Einstellungen konfigurieren.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "repository": "deckerweb/site-essentials",
       "plugin_file": "site-essentials/site-essentials.php",
-      "download_url": "https://github.com/deckerweb/site-essentials/releases/download/v1.2.0/site-essentials-1.2.0.zip",
-      "sha256": "f4f1d3419b99552f25bf6c382905f5c20e05660bf95d30480e2020d198ac9a7b",
+      "download_url": "https://github.com/deckerweb/site-essentials/releases/download/v1.3.0/site-essentials-1.3.0.zip",
+      "sha256": "e15c365ae4d3a3f4931277a6d947eb94b14ed376e360f1a1cab75d53aaa562ee",
       "requires_wp": "7.1",
       "requires_php": "8.2",
       "category": "Admin",
@@ -852,7 +852,7 @@
       "icon_label": "SE",
       "icon_background": "#edf3f0",
       "icon": "assets/icons/site-essentials-c6e2b94cd6fd.png",
-      "published_at": "2026-11-10T13:10:24Z",
+      "published_at": "2026-12-04T00:00:19Z",
       "series_memberships": [],
       "series_memberships_v2": [],
       "sort_order": 230,
@@ -1223,8 +1223,8 @@
       "sort_order": 195
     }
   ],
-  "catalog_revision": "2026-11-13.1",
-  "generated_at": "2026-11-13T17:11:46Z",
+  "catalog_revision": "2026-12-07.1",
+  "generated_at": "2026-12-07T11:53:10Z",
   "requires_library": "0.1.0",
   "series_definitions": {
     "quicknav": {

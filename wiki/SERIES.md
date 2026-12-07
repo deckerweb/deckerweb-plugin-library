@@ -2,7 +2,7 @@
 
 [Deutsch](SERIES-de)
 
-Catalog revision: **2026-11-13.1** · **33 plugins** · **8 series**. A plugin can belong to several series and still appears only once. Combine series with search, installation compatibility and personal status filters.
+Catalog revision: **2026-12-07.1** · **33 plugins** · **8 series**. A plugin can belong to several series and still appears only once. Combine series with search, installation compatibility and personal status filters.
 
 ## Available series
 

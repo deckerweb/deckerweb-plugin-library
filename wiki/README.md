@@ -16,7 +16,7 @@ Installation and activation happen directly in the selected card. Status and err
 
 Component: **Library 1.3.0**. See the [website](https://deckerwebplugins.com/en/library/), [catalog](CATALOG) and [validation](VALIDATION-1.3.0).
 
-Current online catalog: **2026-11-13.1 · 32 plugins · eight series**. Library component: **1.3.0**. Catalog discovery and first installation are separate from ordinary installed-plugin updates.
+Current online catalog: **2026-12-07.1 · 33 plugins · eight series**. Library component: **1.3.0**. Catalog discovery and first installation are separate from ordinary installed-plugin updates.
 
 **Version:** 1.3.0 · WordPress ≥ 6.4 · PHP ≥ 8.0
 
@@ -242,6 +242,8 @@ Developed and published by David Decker — DECKERWEB. A shared embedded compone
 ## Issues, security and support
 
 Use the embedding host repository for ordinary issues and questions, and its private reporting channel for security details. [Security policy](SECURITY).
+
+[Newsletter](https://deckerwebplugins.com/newsletter/?source=deckerweb-plugin-library&platform=github&lang=en)
 
 [Ko-fi](https://ko-fi.com/deckerweb) · [Buy Me a Coffee](https://buymeacoffee.com/daveshine) · [PayPal](https://paypal.me/deckerweb)
 

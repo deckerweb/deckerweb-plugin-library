@@ -16,7 +16,7 @@ Installation und Aktivierung erfolgen direkt in der ausgewählten Karte. Status 
 
 Komponente: **Library 1.3.0**. Siehe [Website](https://deckerwebplugins.com/de/library/), [Katalog](CATALOG-de) und [Prüfstand](VALIDATION-1.3.0-de).
 
-Aktueller Onlinekatalog: **2026-11-13.1 · 32 Plugins · acht Serien**. Library-Komponente: **1.3.0**. Katalogentdeckung und Erstinstallation sind von normalen Bestandsupdates getrennt.
+Aktueller Onlinekatalog: **2026-12-07.1 · 33 Plugins · acht Serien**. Library-Komponente: **1.3.0**. Katalogentdeckung und Erstinstallation sind von normalen Bestandsupdates getrennt.
 
 **Version:** 1.3.0 · WordPress ≥ 6.4 · PHP ≥ 8.0
 
@@ -242,6 +242,8 @@ Entwickelt und herausgegeben von David Decker — DECKERWEB. Gemeinsame eingebet
 ## Fragen, Sicherheit und Unterstützung
 
 Normale Fehler und Fragen im Repository des einbettenden Hosts melden; Sicherheitsdetails über dessen privaten Meldeweg. [Sicherheitsrichtlinie](SECURITY-de).
+
+[Newsletter](https://deckerwebplugins.com/newsletter/?source=deckerweb-plugin-library&platform=github&lang=de)
 
 [Ko-fi](https://ko-fi.com/deckerweb) · [Buy Me a Coffee](https://buymeacoffee.com/daveshine) · [PayPal](https://paypal.me/deckerweb)
 
