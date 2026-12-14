@@ -537,16 +537,16 @@
           "min_version": ""
         }
       ],
-      "version": "1.1.2",
-      "download_url": "https://github.com/deckerweb/purify-elementor/releases/download/v1.1.2/purify-elementor-1.1.2.zip",
-      "sha256": "d44ce8fadd0165575242ddb4d38bf82a7382fd15421179b86db06eff1603c06e",
+      "version": "1.2.0",
+      "download_url": "https://github.com/deckerweb/purify-elementor/releases/download/v1.2.0/purify-elementor-1.2.0.zip",
+      "sha256": "cbea22f0c4006534cab4e1594d9de2ff53444be396d689d8966c5e6dfb433369",
       "requires_wp": "6.7",
       "requires_php": "8.1",
       "github_stars": 1,
       "stars_checked_at": "2026-11-04",
-      "description": "Targeted Elementor advertising cleanup with optional AI, news and locked widget controls.",
-      "description_de": "Gezielte Bereinigung von Elementor-Werbung mit optionalen Einstellungen für KI, Neuigkeiten und gesperrte Widgets.",
-      "published_at": "2026-11-09T00:22:55Z",
+      "description": "Targeted Elementor cleanup with a personal pause, compact widgets and local support information.",
+      "description_de": "Gezielte Elementor-Bereinigung mit persönlicher Pause, kompakten Widgets und lokalen Supportinformationen.",
+      "published_at": "2026-12-14T07:44:18Z",
       "series_memberships": [
         "purify"
       ],
@@ -1223,8 +1223,8 @@
       "sort_order": 195
     }
   ],
-  "catalog_revision": "2026-12-07.1",
-  "generated_at": "2026-12-07T11:53:10Z",
+  "catalog_revision": "2026-12-14.1",
+  "generated_at": "2026-12-14T07:45:49Z",
   "requires_library": "0.1.0",
   "series_definitions": {
     "quicknav": {
