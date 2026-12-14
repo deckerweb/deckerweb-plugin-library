@@ -2,13 +2,13 @@
 
 [English](CATALOG.md)
 
-Aktuelle Library: **1.3.0** · Katalogrevision **2026-12-07.1**.
+Aktuelle Library: **1.3.0** · Katalogrevision **2026-12-14.1**.
 
 Der Katalog enthält 33 freigegebene öffentliche Plugin-Releases in 8 Serien. Jeder Eintrag legt Repository, Hauptdatei, Erstinstallationsversion, Original-ZIP, SHA256 und Voraussetzungen fest. Der Katalogabruf ist optional, standardmäßig aus und wird 24 Stunden gespeichert. Neue Plugins und Katalogänderungen werden ausdrücklich geprüft. Ältere Leser behalten ihr historisches konservatives Verhalten.
 
 Originalicons werden lokal mitgeliefert. Ohne passendes lokales Icon erscheint ein Kürzel auf dezentem Hintergrund; ein explizites `icon_background` hat Vorrang vor der stabilen Pastellpalette. Dezente Hover-/Tastaturfokusdarstellung bleibt erhalten. Keine externen Icons, Skripte oder ausführbaren Kataloginhalte. WPCodeBox QuickNav verwendet in dieser Library sein lokales Originalicon.
 
-Aktuelle [Katalog-Release-/Paketquellen](CATALOG-SOURCES-2026-12-07.1.json). Katalogversionen bestimmen Pakete für Erstinstallationen, begrenzen aber keine Bestandsupdates.
+Aktuelle [Katalog-Release-/Paketquellen](CATALOG-SOURCES-2026-12-14.1.json). Katalogversionen bestimmen Pakete für Erstinstallationen, begrenzen aber keine Bestandsupdates.
 
 ## Pluginupdates und der Onlinekatalog
 
@@ -23,4 +23,4 @@ Kein Update gemeldet bedeutet: Im vorhandenen WordPress-Updatestand liegt kein n
 Einstellungen → deckerweb Library (bei Multisite Netzwerkverwaltung → Einstellungen) steuert den optionalen Onlineabruf. Ausblenden ändert nur die Sichtbarkeit. Beide Einstellungen lassen Bestandsupdates unabhängig. Frühere Komponenten können noch ihr älteres Freigabeverhalten besitzen; beide Komponenten für das vollständige aktuelle Verhalten aktualisieren.
 
 
-Revision 2026-12-07.1 enthält Multisite Toolbar Additions 4.3.0 und Site Essentials 1.3.0. Der Katalog umfasst 33 Plugins in acht Serien.
+Revision 2026-12-14.1 enthält Brand Admin Schemes 1.3.0 und Purify Elementor 1.2.0. Der Katalog umfasst 33 Plugins in acht Serien. Library bleibt bei 1.3.0.
