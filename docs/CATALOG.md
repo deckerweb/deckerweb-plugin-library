@@ -2,13 +2,13 @@
 
 [Deutsch](CATALOG-de.md)
 
-Current Library: **1.3.0** · catalog revision **2026-12-14.1**.
+Current Library: **1.3.0** · catalog revision **2026-12-22.1**.
 
 The catalog contains 33 approved public plugin releases in 8 series. Each entry pins repository identity, main file, first-installation version, original ZIP URL, SHA256 and requirements. Catalog retrieval is optional, off by default and cached for 24 hours. New plugins and catalog changes require explicit review. Older readers retain their historical conservative behavior.
 
 Original icons are bundled locally. Initials use a subtle background when no matching local icon exists; an explicit `icon_background` takes precedence over the stable pastel palette. Cards retain subtle hover/keyboard focus. No remote icons, scripts or executable catalog code are loaded. WPCodeBox QuickNav uses its local original icon in this Library version.
 
-Current [catalog release/package sources](CATALOG-SOURCES-2026-12-14.1.json). Catalog versions choose first-installation packages; they do not cap installed-plugin updates.
+Current [catalog release/package sources](CATALOG-SOURCES-2026-12-22.1.json). Catalog versions choose first-installation packages; they do not cap installed-plugin updates.
 
 ## Plugin updates and the online catalog
 
@@ -23,4 +23,4 @@ For a plugin not installed yet, Install now uses the verified catalog package. L
 Settings → deckerweb Library (Network Admin → Settings on Multisite) controls optional online metadata. Hiding the catalog changes visibility only. Both settings leave installed-plugin updates independent. Previous versions may still use their older catalog-approval behavior; update both components for the complete current behavior.
 
 
-Revision 2026-12-14.1 includes Brand Admin Schemes 1.3.0 and Purify Elementor 1.2.0. The catalog contains 33 plugins in eight series. Library remains 1.3.0.
+Revision 2026-12-22.1 includes Site Essentials 1.4.0 and Tools for WooCommerce 1.1.1. Purify Elementor 1.2.0 remains included.
