@@ -638,14 +638,14 @@
         "purify"
       ],
       "icon": "assets/icons/purify-wpforms-lite-730dc2781ea5.png",
-      "version": "1.1.2",
-      "download_url": "https://github.com/deckerweb/purify-wpforms-lite/releases/download/v1.1.2/purify-wpforms-lite.zip",
-      "sha256": "45b4eafd981d5c0da657e7beb241f30b26997dfb3bb8f6bf9e15bdd2669e1485",
+      "version": "1.2.0",
+      "download_url": "https://github.com/deckerweb/purify-wpforms-lite/releases/download/v1.2.0/purify-wpforms-lite.zip",
+      "sha256": "343907a672b2fd877ebefe7cfe6bbcacdc59a4458d22333b5a746204f831a4ef",
       "requires_wp": "6.7",
       "requires_php": "8.1",
       "github_stars": 1,
       "stars_checked_at": "2026-11-04",
-      "published_at": "2026-11-09T00:23:10Z",
+      "published_at": "2026-12-29T10:39:26Z",
       "icon_label": "PFL",
       "sort_order": 160,
       "series_memberships_v3": [
@@ -1223,8 +1223,8 @@
       "sort_order": 195
     }
   ],
-  "catalog_revision": "2026-12-22.1",
-  "generated_at": "2026-12-23T19:51:18Z",
+  "catalog_revision": "2026-12-29.1",
+  "generated_at": "2026-12-29T10:40:48Z",
   "requires_library": "0.1.0",
   "series_definitions": {
     "quicknav": {
