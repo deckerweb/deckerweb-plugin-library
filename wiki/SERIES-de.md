@@ -2,7 +2,7 @@
 
 [English](SERIES)
 
-Katalogrevision: **2026-12-29.1** · **33 Plugins** · **8 Serien**. Ein Plugin kann mehreren Serien angehören und erscheint trotzdem nur einmal. Serien lassen sich mit Suche, Installationsvoraussetzungen und persönlichen Statusfiltern kombinieren.
+Katalogrevision: **2026-12-29.2** · **33 Plugins** · **8 Serien**. Ein Plugin kann mehreren Serien angehören und erscheint trotzdem nur einmal. Serien lassen sich mit Suche, Installationsvoraussetzungen und persönlichen Statusfiltern kombinieren.
 
 ## Verfügbare Serien
 
